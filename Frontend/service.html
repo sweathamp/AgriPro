@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services | GPPM Puratchi Uzhavan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- === NAVBAR === -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">GPPM PURATCHI UZHAVAN</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- === PAGE HEADER === -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Book Session & Service</h1>
+      <p>Connect with our experts to schedule training or maintenance for your AgriBot.</p>
+    </div>
+  </section>
+
+  <!-- === SERVICE FORM === -->
+  <section class="form-section container">
+    <form class="form-box">
+      <input type="text" placeholder="Full Name" required>
+      <input type="text" placeholder="Contact Number" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="text" placeholder="Address / Farm Location" required>
+      <div class="btn-row">
+        <!-- Added unique IDs -->
+        <button id="bookTrainingBtn" class="btn" type="button">Book Training</button>
+        <button id="bookServiceBtn" class="btn" type="button">Book Service</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- === LOCATION MAP === -->
+  <section class="section-header">
+    <h2>Our Location</h2>
+    <div class="locations-grid">
+      <div class="map-placeholder"></div>
+    </div>
+  </section>
+
+  <!-- === FOOTER === -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 GPPM PURATCHI UZHAVAN | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- === LINK TO MAIN.JS === -->
+  <script src="main.js"></script>
+</body>
+</html>
